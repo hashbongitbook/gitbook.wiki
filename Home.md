@@ -1,1 +1,1 @@
-Welcome to the gitbook wiki!
+Welcome to the gitbook Hashbon API!
