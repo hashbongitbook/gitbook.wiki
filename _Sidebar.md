@@ -7,4 +7,4 @@
       3. [Проверка статуса инвойса](https://github.com/hashbongitbook/gitbook/wiki/Создание-счёта-на-оплату#Проверка-статуса-инвойса)
       4. [Webhook](https://github.com/hashbongitbook/gitbook/wiki/Создание-счёта-на-оплату#webhook)
       5. [Таблица соответствия числовых значений статусов инвойсов](https://github.com/hashbongitbook/gitbook/wiki/Создание-счёта-на-оплату#Таблица-соответствия-числовых-значений-статусов-инвойсов)
-      6. [Получить coin address](https://github.com/hashbongitbook/gitbook/wiki/Создание-счёта-на-оплату#Таблица-соответствия-числовых-значений-статусов-инвойсов)
+      6. [Получить coin address](https://github.com/hashbongitbook/gitbook/wiki/Создание-счёта-на-оплату#Получить-coin-address)
